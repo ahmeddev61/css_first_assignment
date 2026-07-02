@@ -1,0 +1,18 @@
+h1 {
+  color: blueviolet;
+  text-align: center;
+}
+.container {
+  background-color: rgba(150, 200, 50, 0.2);
+  width: 2000px;
+  height: 1500px;
+  opacity: 0.9;
+  background-image: url(./images/nature.png);
+  background-repeat: no repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: top right;
+}
+.container {
+  background: red no repeat scroll fixed 40% 10%;
+}
